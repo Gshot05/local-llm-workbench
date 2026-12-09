@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased · цель v1.0.0 · 2026-12-09
+## v1.0.0
 
 - Agent-native установка и аудит для Windows и macOS Apple Silicon с llama.cpp, OpenCode и проверками на целевом компьютере.
 - Профили Balanced, Performance и Quality, методика замеров и возврат к рабочим настройкам.

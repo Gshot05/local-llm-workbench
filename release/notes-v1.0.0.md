@@ -1,4 +1,4 @@
-# Local LLM Workbench v1.0.0 · черновик заметок о выпуске
+# Local LLM Workbench v1.0.0
 
 Workbench даёт агенту маршрут настройки локальной LLM на Windows и macOS Apple Silicon. Референсный стек использует llama.cpp и OpenCode.
 

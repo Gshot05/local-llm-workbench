@@ -3,7 +3,7 @@
   "project": "Local LLM Workbench",
   "targetVersion": "1.0.0",
   "license": "MIT",
-  "status": "unreleased",
+  "status": "ready-for-publication",
   "platforms": [
     "windows",
     "macos-apple-silicon"
