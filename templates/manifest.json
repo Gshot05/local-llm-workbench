@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "0.1.0",
+  "workbenchVersion": null,
+  "lastUpdatedAt": null,
+  "platform": null,
+  "hardware": {},
+  "components": {},
+  "model": null,
+  "profile": null,
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "arguments": []
+  },
+  "modules": [],
+  "overrides": {},
+  "verification": {
+    "status": "not-run",
+    "checkedAt": null,
+    "checks": {}
+  }
+}

@@ -1,0 +1,27 @@
+# Local data
+.env
+.env.*
+*.local.json
+*.local.jsonc
+*.log
+*.bak
+*.bak.*
+**/opencode.json
+**/opencode.jsonc
+.playwright-mcp/
+secrets/
+credentials/
+backups/
+state/
+models/
+*.gguf
+*.gguf.part
+*.exe
+*.dll
+*.dylib
+*.zip
+*.7z
+*.pem
+*.key
+.DS_Store
+Thumbs.db

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local LLM Workbench installation manifest",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "workbenchVersion",
+    "platform",
+    "components",
+    "model",
+    "server",
+    "modules",
+    "verification"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "workbenchVersion": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "lastUpdatedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "platform": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "windows",
+        "macos",
+        null
+      ]
+    },
+    "hardware": {
+      "type": "object"
+    },
+    "components": {
+      "type": "object"
+    },
+    "model": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "balanced",
+        "performance",
+        "quality",
+        null
+      ]
+    },
+    "server": {
+      "type": "object",
+      "required": [
+        "host",
+        "port",
+        "arguments"
+      ],
+      "properties": {
+        "host": {
+          "type": "string",
+          "minLength": 1
+        },
+        "port": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535
+        },
+        "arguments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "modules": {
+      "type": "array"
+    },
+    "overrides": {
+      "type": "object"
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "status",
+        "checkedAt",
+        "checks"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not-run",
+            "pending",
+            "verified",
+            "failed"
+          ]
+        },
+        "checkedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "checks": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

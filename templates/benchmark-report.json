@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.1.0",
+  "recordedAt": null,
+  "platform": null,
+  "hardware": {},
+  "runtime": {
+    "version": null,
+    "backend": null,
+    "arguments": []
+  },
+  "model": {
+    "id": null,
+    "revision": null,
+    "quantization": null,
+    "chatTemplate": null
+  },
+  "profile": null,
+  "workload": {
+    "promptId": null,
+    "cacheMode": null,
+    "warmupCount": null,
+    "parallelSlots": null,
+    "maxOutputTokens": null
+  },
+  "samples": [],
+  "sampleExample": {
+    "promptTokens": null,
+    "cachedPromptTokens": null,
+    "generatedTokens": null,
+    "promptTokensPerSecond": null,
+    "generationTokensPerSecond": null,
+    "ttftMs": null,
+    "totalMs": null,
+    "peakRamMiB": null,
+    "peakVramMiB": null,
+    "swapDeltaMiB": null,
+    "memoryPressure": null,
+    "qualityChecks": [],
+    "unavailableMetrics": {}
+  },
+  "deployment": {
+    "elapsedSeconds": null,
+    "modelDownloadSeconds": null,
+    "setupExcludingModelDownloadSeconds": null,
+    "manualSteps": null
+  }
+}
