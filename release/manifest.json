@@ -1,7 +1,7 @@
 {
   "schemaVersion": "0.1.0",
   "project": "Local LLM Workbench",
-  "targetVersion": "1.1.0",
+  "targetVersion": "1.1.1",
   "license": "MIT",
   "status": "ready-for-publication",
   "platforms": [
@@ -19,5 +19,5 @@
   },
   "workflowStatus": "experimental",
   "verifiedConfigurations": [],
-  "releaseNotes": "notes-v1.1.0.md"
+  "releaseNotes": "notes-v1.1.1.md"
 }
