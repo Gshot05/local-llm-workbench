@@ -1,11 +1,11 @@
 # Матрица совместимости
 
-Состояние на 2026-12-09. Статусы определены в [ACCEPTANCE](ACCEPTANCE.md#13-validation-status).
+Состояние на 2026-12-10. Статусы определены в [ACCEPTANCE](ACCEPTANCE.md#13-validation-status).
 
 | Целевая конфигурация | Статус Workbench | Основание |
 | --- | --- | --- |
 | Windows 11 Pro x64 26H2, Ryzen 5 5600, RTX 3070 8 ГиБ, 16 ГБ RAM, llama.cpp CUDA | Verified | [Audit → Migrate на месте](#миграция-windows-на-rtx-3070) по Workbench v1.0.0. |
-| Windows x64, RTX 3060 12 ГБ, llama.cpp CUDA | Experimental | Есть исторические результаты компонентов. Сценарий текущих инструкций ещё не выполнен. |
+| Windows x64, RTX 3060 12 ГБ, llama.cpp CUDA | Experimental | На существующей сборке проверен модуль Comfy MCP Go v0.1.2. Полный сценарий Workbench остаётся непроверенным. [Результат пробы](../release/notes-v1.1.2.md). |
 | macOS Apple Silicon, M5 Pro 24 ГБ, llama.cpp Metal | Experimental | Есть исторические клиентские замеры и наблюдения swap. Сценарий текущих инструкций ещё не выполнен. |
 | Windows, CPU или другой backend | Experimental | Совместимость проверяется по выбранной сборке и модели. |
 | macOS Intel, Linux, WSL | Unsupported | Платформенные сценарии v1.0.0 ограничены Windows и macOS Apple Silicon. |

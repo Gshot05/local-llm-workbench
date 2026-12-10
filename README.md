@@ -4,7 +4,7 @@
 
 Agent-native instructions for setting up or auditing local LLM environments on Windows and Apple Silicon macOS. A terminal-capable agent works through the repository with you. llama.cpp is the runtime, and OpenCode is the reference client.
 
-**v1.1.1.** The documented workflows are experimental pending verification on target machines. See [compatibility](docs/COMPATIBILITY.md), [known limitations](docs/KNOWN_LIMITATIONS.md), and [release notes](release/notes-v1.1.1.md).
+**v1.1.2.** The documented workflows are experimental pending verification on target machines. See [compatibility](docs/COMPATIBILITY.md), [known limitations](docs/KNOWN_LIMITATIONS.md), and [release notes](release/notes-v1.1.2.md).
 
 ## Quick start
 
