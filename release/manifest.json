@@ -1,7 +1,7 @@
 {
   "schemaVersion": "0.1.0",
   "project": "Local LLM Workbench",
-  "targetVersion": "1.0.0",
+  "targetVersion": "1.1.0",
   "license": "MIT",
   "status": "ready-for-publication",
   "platforms": [
@@ -13,10 +13,11 @@
     "referenceClient": "OpenCode V2",
     "optionalModules": [
       "Playwright",
-      "WEEEK"
+      "WEEEK",
+      "ComfyUI"
     ]
   },
   "workflowStatus": "experimental",
   "verifiedConfigurations": [],
-  "releaseNotes": "notes-v1.0.0.md"
+  "releaseNotes": "notes-v1.1.0.md"
 }

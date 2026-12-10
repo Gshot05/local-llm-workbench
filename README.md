@@ -4,7 +4,7 @@
 
 Agent-native instructions for setting up or auditing local LLM environments on Windows and Apple Silicon macOS. A terminal-capable agent works through the repository with you. llama.cpp is the runtime, and OpenCode is the reference client.
 
-**v1.0.0.** The documented workflows are experimental pending verification on target machines. See [compatibility](docs/COMPATIBILITY.md), [known limitations](docs/KNOWN_LIMITATIONS.md), and [release notes](release/notes-v1.0.0.md).
+**v1.1.0.** The documented workflows are experimental pending verification on target machines. See [compatibility](docs/COMPATIBILITY.md), [known limitations](docs/KNOWN_LIMITATIONS.md), and [release notes](release/notes-v1.1.0.md).
 
 ## Quick start
 
@@ -15,6 +15,6 @@ Give your agent a link to the repository or access to this local checkout, and u
 - **Update:** “Follow AGENTS.md and audit my existing setup. Prepare an update plan covering versions, backups and rollback.”
 - **Optimize:** “Follow AGENTS.md and assess whether my local model can run faster within my memory budget. Propose measurements and a reversible change.”
 
-For manual setup, follow [Install](workflows/install.md) and the [Windows](win/README.md) or [macOS](mac/README.md) guide. Optional MCP tools are selected with the user.
+For manual setup, follow [Install](workflows/install.md) and the [Windows](win/README.md) or [macOS](mac/README.md) guide. Choose a [model supported by llama.cpp](shared/model-selection.md) that fits your hardware and select any [optional MCP modules](modules/README.md#выбор-mcp) you need.
 
 [Architecture](docs/ARCHITECTURE.md) · [Tasks](docs/TASKS.md) · [Acceptance](docs/ACCEPTANCE.md)
